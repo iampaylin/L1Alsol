@@ -1,8 +1,9 @@
-# L1Alsol | New Patch 3.1.0
+# L1 | New Patch 4.0.0
 
-<img src="./Alsol - Nível 1.png">
+<img src="./Level1.png">
 
 Novo patch:
 
-- Reformulação dos tipos de serviço
-- Novos campos de ações do nível 1: Realizada abertura da O.S. e Teste de ping
+- Remoção de temas personalizados
+- Temas branco e preto adicionados com base na nova identidade
+- Novo design
